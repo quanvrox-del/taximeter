@@ -1,0 +1,26 @@
+name: TaxiMeter
+options:
+  bundleIdPrefix: com.taxi
+  deploymentTarget:
+    iOS: "13.0"
+targets:
+  TaxiMeter:
+    type: application
+    platform: iOS
+    sources:
+      - TaxiMeter
+    info:
+      path: TaxiMeter/Info.plist
+      properties:
+        CFBundleDisplayName: Taxi Meter
+        UILaunchScreen: {}
+        LSRequiresIPhoneOS: true
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        NSLocationWhenInUseUsageDescription: Ứng dụng cần vị trí để tính quãng đường và cước taxi.
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.taxi.meter
+        CODE_SIGNING_ALLOWED: "NO"
+        CODE_SIGNING_REQUIRED: "NO"
+        CODE_SIGN_IDENTITY: ""
+        SWIFT_VERSION: "5.0"
